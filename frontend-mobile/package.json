@@ -1,0 +1,10 @@
+{
+  "name": "bingo-mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.73.4",
+    "socket.io-client": "^4.7.4"
+  }
+}
